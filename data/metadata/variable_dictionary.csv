@@ -1,0 +1,18 @@
+variable,definition,unit_or_type
+iso3,ISO-3 country code,identifier
+group,G7 or E7 analytical group,categorical
+year,Calendar year,year
+green_bond_usd_b,Annual green-bond issuance,billion US dollars
+renewable_twh,Bioenergy + hydro + other renewables + solar + wind generation,TWh
+bioenergy_twh,Bioenergy generation,TWh
+renewable_ex_bio_twh,Renewable generation excluding bioenergy,TWh
+total_generation_twh,Total electricity generation across fuel categories,TWh
+renewable_share_pct,100 × renewable_twh / total_generation_twh,percent
+renewable_ex_bio_share_pct,100 × renewable_ex_bio_twh / total_generation_twh,percent
+gdp_current_usd,GDP at current prices,US dollars
+gdp_growth_pct,Real GDP growth,annual percent
+green_bond_intensity_pct_gdp,100 × green-bond issuance / current-price GDP,percent of GDP
+log1p_green_bond_usd_b,ln(1 + green_bond_usd_b),log units
+total_generation_growth_pct,100 × first difference of ln(total generation),approx. percent
+log_renewable_generation,ln(renewable_twh),log units
+renewable_generation_log_growth,First difference of ln(renewable_twh),log difference

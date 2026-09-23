@@ -1,0 +1,4 @@
+green_bond_exposure,coefficient,clustered_se,wild_ci_low,wild_ci_high,wild_p,holm_adjusted_p,n
+Contemporaneous (t),1.376,1.413,-2.299,5.013,0.447,0.564,154
+One-year lag (t-1),2.426,1.507,-1.009,5.84,0.282,0.564,154
+Two-year lag (t-2),2.751,1.481,0.045,5.446,0.044,0.132,140
