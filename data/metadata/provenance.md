@@ -49,7 +49,7 @@ Principal period: 2014–2024.
 
 The contemporaneous and one-year-lag specifications use 154 observations.
 
-The two-year principal model follows the manuscript implementation and uses 2015–2024 (140 observations).
+All three principal horizon-specific models use the common 2014–2024 estimation sample (154 observations). The 2013 and 2012 green-bond observations are retained only as pre-sample history to construct the one- and two-year lagged exposures for 2014.
 
 ## Missing and zero values
 

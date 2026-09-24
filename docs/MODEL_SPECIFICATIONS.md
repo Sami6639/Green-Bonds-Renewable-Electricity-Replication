@@ -33,9 +33,9 @@ Country and year fixed effects are included.
 
 - `t`: 2014–2024
 - `t-1`: 2014–2024, using 2013 financing for the first lagged observation
-- `t-2`: 2015–2024, using 2013 financing for the first included two-year-lag observation
+- `t-2`: 2014–2024, using 2012 financing to construct the two-year lag for 2014
 
-This convention reproduces the manuscript sample counts.
+All three primary horizon-specific models therefore use the same 154 country-year observations. Pre-sample issuance history is used only to construct lagged exposures and does not alter the estimation sample.
 
 ## Inference
 

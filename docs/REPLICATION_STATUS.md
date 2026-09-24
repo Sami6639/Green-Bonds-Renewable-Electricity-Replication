@@ -8,7 +8,7 @@ The bundled tests verify:
 
 - 14 countries and 266 country-years over 2006–2024;
 - 154 observations in the 2014–2024 principal contemporaneous/one-year-lag sample;
-- 140 observations in the 2015–2024 principal two-year-lag sample;
+- 154 observations in each 2014–2024 primary horizon-specific sample, with pre-sample 2012–2013 issuance used to construct lags;
 - the renewable-share construction identity;
 - the three primary TWFE point estimates;
 - the three primary small-sample-corrected country-clustered standard errors; and

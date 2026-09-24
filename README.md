@@ -22,14 +22,13 @@ The paper examines whether national green-bond market intensity is associated wi
 
 Within the principal 2014–2024 panel:
 
-- **154 country-year observations** enter the contemporaneous and one-year-lag specifications.
-- The two-year-lag principal model contains **140 observations**, corresponding to 2015–2024.
+- **154 country-year observations** enter each of the three primary horizon-specific models over 2014–2024. Pre-sample issuance history from 2012–2013 is used only to construct the lagged exposures for 2014.
 - Contemporaneous green-bond intensity: coefficient **1.376**, wild-bootstrap **p = 0.447**.
 - One-year lag: coefficient **2.426**, wild-bootstrap **p = 0.282**.
-- Two-year lag: coefficient **2.751**, nominal wild-bootstrap **p = 0.044**.
-- The conservative Holm family-wise adjusted p-value for the two-year primary coefficient is **0.132**.
+- Two-year lag: coefficient **2.880**, wild-bootstrap **p = 0.083**.
+- The conservative Holm family-wise adjusted p-value for the two-year primary coefficient is **0.249**.
 - G7–E7 interaction estimates are economically different in sign and magnitude but remain statistically imprecise at the prespecified 5% threshold.
-- The evidence is therefore described as a **delayed but specification-sensitive pattern**, not as a causal effect or a universal green-finance effect.
+- The point estimates increase with lag length, but none of the three primary horizon-specific coefficients is statistically resolved after family-wise adjustment. The evidence is therefore described as a **suggestive delayed but specification-sensitive pattern**, not as a causal effect or a universal green-finance effect.
 
 The exact manuscript-reported rounded numerical outputs are stored under `outputs/tables/`, `outputs/results/`, and `outputs/figures/`. Fresh outputs from `python run_all.py` are written under `outputs/recomputed/` so that a new software stack or bootstrap random stream cannot silently overwrite the frozen manuscript record.
 

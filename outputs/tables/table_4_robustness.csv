@@ -1,8 +1,8 @@
 specification,exposure_horizon,coefficient,wild_p,interpretation_boundary
-Principal share model,GBI(t-2),2.751,0.044,"Positive delayed estimate; nominal result, not multiplicity-robust"
-Joint distributed lag,GBI(t-2),2.297,0.08,"Positive, not independently resolved"
-Extended period,GBI(t-2),5.343,0.053,"Same direction, wider uncertainty"
-Renewables excluding bioenergy,GBI(t-2),2.617,0.064,Same direction
-Raw log issuance,ln(1+GB)(t-2),0.509,0.46,No resolved association
-Log renewable generation,GBI(t-2),-0.045,0.081,No positive level effect
+Principal share model,GBI(t-2),2.880,0.083,Positive point estimate; not statistically resolved
+Joint distributed lag,GBI(t-2),2.314,0.088,Positive point estimate; not independently resolved
+Extended period,GBI(t-2),5.343,0.053,Same direction; wider uncertainty
+Renewables excluding bioenergy,GBI(t-2),2.661,0.098,Same direction; not statistically resolved
+Raw log issuance,ln(1+GB)(t-2),0.577,0.514,No resolved association
+Log renewable generation,GBI(t-2),-0.054,0.090,No positive level effect
 Renewable-generation growth,GBI(t),-4.296,0.027,Negative contemporaneous association

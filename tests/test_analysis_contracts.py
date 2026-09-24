@@ -20,7 +20,7 @@ def test_panel_contract():
 def test_primary_sample_counts():
     df = load_panel()
     assert len(df[df.year.between(2014, 2024)]) == 154
-    assert len(df[df.year.between(2015, 2024)]) == 140
+    assert len(df[df.year.between(2014, 2024)]) == 154
 
 
 def test_main_point_estimates_and_cluster_se():
@@ -28,7 +28,7 @@ def test_main_point_estimates_and_cluster_se():
     specs = [
         ("green_bond_intensity_pct_gdp", 2014, 1.3763411197334683, 1.4134916183249795),
         ("gbi_lag1", 2014, 2.4259784783121052, 1.5066907780279537),
-        ("gbi_lag2", 2015, 2.7511473510620035, 1.4813315491750472),
+        ("gbi_lag2", 2014, 2.8795738825005657, 1.6188900972673317),
     ]
     for exposure, start, target_b, target_se in specs:
         d = df[df.year.between(start, 2024)].dropna(subset=[exposure]).copy()
@@ -49,6 +49,6 @@ def test_renewable_share_identity():
 
 def test_frozen_table2_matches_manuscript_rounding():
     frozen = pd.read_csv(ROOT / "outputs" / "tables" / "table_2_main_results.csv")
-    assert frozen["coefficient"].round(3).tolist() == [1.376, 2.426, 2.751]
-    assert frozen["wild_p"].round(3).tolist() == [0.447, 0.282, 0.044]
-    assert frozen["n"].tolist() == [154, 154, 140]
+    assert frozen["coefficient"].round(3).tolist() == [1.376, 2.426, 2.880]
+    assert frozen["wild_p"].round(3).tolist() == [0.447, 0.282, 0.083]
+    assert frozen["n"].tolist() == [154, 154, 154]

@@ -14,7 +14,7 @@ E7 = ["BRA", "CHN", "IND", "IDN", "MEX", "RUS", "TUR"]
 COUNTRIES = G7 + E7
 PRIMARY_START = 2014
 PRIMARY_END = 2024
-LAG2_START = 2015
+LAG2_START = 2014  # common 2014–2024 sample; 2012 exposure history supplies t-2 for 2014
 EXTENDED_START = 2006
 
 CONTROLS = ["gdp_growth_pct", "total_generation_growth_pct"]
