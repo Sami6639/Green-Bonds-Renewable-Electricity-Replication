@@ -33,6 +33,10 @@ python tests/test_analysis_contracts.py
 
 The first two commands check stored files. The third carries out independent estimates and tests on the saved results. To check a fresh run, append the path to its directory to the third command.
 
+## Comparison to the earlier paper
+
+Run `python tests/audit_original.py --results recomputed` to compare common estimates to the original files in this repository. Omit `--results recomputed` to compare the two archived versions. The script reports the two raw bootstrap probabilities that differ in the original Table 4 and fails if another numerical discrepancy appears in the checked cells. See the [comparison record](REPLICATION_STATUS.md#comparison-with-the-initial-submission) for details.
+
 ## Matching the article files
 
 The manuscript and submission material remain outside this repository. With local copies, the following command checks the article title, 11 native equations, all editable table panels, embedded images, current text and equation tokens in the marked copy, and the two ZIP archives. Supply paths to your own files. The last three file options are optional.

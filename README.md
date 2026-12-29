@@ -17,7 +17,7 @@ python run_all.py --strict --output recomputed
 
 The command verifies the archive, starts with empty output directories, regenerates all 51 result files, and independently refits the estimates. It refuses to overwrite an existing directory. Omit `--output recomputed` for a temporary run. The analysis works offline once the dependencies are installed.
 
-The [Replication directory](Replication/) contains the 80 files from the revised research archive, including its checksum manifest. The [original directory](original/) preserves the [initial analysis at 89bb154](https://github.com/Sami6639/Green-Bonds-Renewable-Electricity-Replication/tree/89bb154560bd66817551ebbbf3c4f2a476565f61). The root command runs the revised analysis only.
+The [Replication directory](Replication/) contains the 80 files from the revised research archive, including its checksum manifest. The [original directory](original/) preserves the [initial analysis at 89bb154](https://github.com/Sami6639/Green-Bonds-Renewable-Electricity-Replication/tree/89bb154560bd66817551ebbbf3c4f2a476565f61). The root command runs the revised analysis only. A [separate comparison](docs/REPLICATION_STATUS.md#comparison-with-the-initial-submission) documents two differences in raw bootstrap probabilities in the initial Table 4. All seven coefficients in that table agree.
 
 ## What changes when hydropower is excluded?
 

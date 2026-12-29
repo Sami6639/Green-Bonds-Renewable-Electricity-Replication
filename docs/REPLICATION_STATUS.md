@@ -34,6 +34,17 @@ The 1,554 rows comprise 324 main and alternative results, 36 group-specific resu
 
 The contrasts subtract the contemporaneous issuance slope from the corresponding lagged slope. The two Holm probabilities per row use a separate family for each sample. Pooling the six non-hydro contrasts gives a minimum adjusted p value of 0.0882. Including both definitions raises the minimum to 0.1764. The evidence depends on the comparison family and influential observations. Reproducing these estimates does not establish a causal effect.
 
+## Comparison with the initial submission
+
+The [historical comparison](../tests/audit_original.py) checks the corresponding hydro-inclusive estimates in sample A against the [original outputs](../original/outputs/). It uses the revised calculation and reads the earlier files at their reported precision. It does not execute the earlier dependency stack. The numerical entries in the first three tables, both sets of figure data, the joint slopes and both planned contrasts agree. All seven coefficients in the original Table 4 agree. Two of its raw bootstrap probabilities differ.
+
+| Initial Table 4 specification | Original coefficient | Archived raw p | Recomputed raw p, 9,999 draws | Recomputed raw p, 99,999 draws |
+| --- | ---: | ---: | ---: | ---: |
+| Extended period, two-year lag | 5.343 | 0.053 | 0.0506 | 0.0521 |
+| Renewable-generation growth, same year | −4.296 | 0.027 | 0.0255 | 0.0265 |
+
+Both checks use the same original outcome definition and a seed of 42. Neither comparison changes the unadjusted decision at 5%. The archived numbers alone cannot explain the discrepancy. The original file remains unchanged. The revised estimates are in [models.csv](../Replication/outputs/models.csv) and [long_run.csv](../Replication/outputs/long_run.csv). The growth estimate in revised Table S9 uses the within-sample Holm probability of 0.077. These historical differences do not affect the exact match to the revised archive.
+
 ## Checks requiring local source files
 
 The [input audit](../tests/audit_sources.py) verified five file digests, all 266 panel rows and 11 annual sets of reference totals against the historical IMF, Ember, World Bank and original panel files. A separate Energy Institute transcription reproduced 154 generation gaps and two 2024 coverage shares.
