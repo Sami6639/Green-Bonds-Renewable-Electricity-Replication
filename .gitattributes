@@ -4,3 +4,6 @@
 *.jpeg binary
 *.pdf binary
 *.docx binary
+# Preserve the exact bytes (including mixed line endings and UTF-8 BOMs) of the deposited record.
+Replication/** -text
+original/** -text

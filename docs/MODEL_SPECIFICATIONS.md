@@ -1,68 +1,31 @@
 # Model specifications
 
-## Primary outcome
+The [eleven LaTeX equations](../Replication/documentation/equations.tex) follow the manuscript numbering.
 
-Renewable electricity share:
+## Measures and samples
 
-`RES_it = 100 × REG_it / TEG_it`
+Equations (1)–(5) define the share, physical output, growth and issuance measures. The main share is 100 times renewable generation excluding hydro divided by all domestic electricity generation. The comparison uses all renewable generation. The paired difference is the negative of hydro's domestic generation share. Slope units refer to percentage points of the electricity share per percentage point of issuance relative to GDP.
 
-where `REG` is renewable generation and `TEG` is total generation.
+The G7 comprises Canada, France, Germany, Italy, Japan, the United Kingdom and the United States. The E7 comprises Brazil, China, India, Indonesia, Mexico, Russia and Türkiye. Each retained country-year has equal weight. Construct the lagged series on the unfiltered panel, then form the samples.
 
-## Primary financing exposure
+| Sample | Inclusion rule for years t, t−1 and t−2 | G7 | E7 | Total |
+| --- | --- | ---: | ---: | ---: |
+| A | All observations. A source blank is coded as zero and flagged as unreported. | 77 | 77 | 154 |
+| B | Remove histories containing any of four specifically flagged blanks. | 77 | 67 | 144 |
+| C | Require a positive recorded amount in each of the three years. | 68 | 42 | 110 |
 
-Green-bond intensity:
+## Hypotheses and estimation
 
-`GBI_it = 100 × green-bond issuance / nominal GDP`
+- **H1.** Equation (6) estimates each horizon separately. The contemporaneous non-hydro slope is positive in all samples. Its interval includes zero in each case.
+- **H2.** Equation (7) includes contemporaneous issuance and both lags jointly. Each contrast subtracts the current slope from one lagged slope. Support for a positive lagged association also requires evidence about its level. Significant contrasts within a sample therefore give limited support for timing.
+- **H3.** Equations (8) and (9) compare E7 and G7 slopes directly. Every estimated non-hydro interaction is negative. None is statistically significant at 5%. Separate group regressions permit different year effects and control slopes.
 
-with issuance and GDP expressed in consistent US-dollar units.
+Level models include country and year fixed effects, real GDP growth and 100 times the log change in total generation. Equation (10) uses first differences with year effects. Differencing the second lag uses a fourth issuance year. The common restricted samples then have 154, 141 and 97 rows. See [Table S10](../Replication/tables/Table_S10.csv) for alternative windows.
 
-## Baseline two-way fixed-effects model
+## Inference and diagnostic checks
 
-`RES_it = alpha_i + lambda_t + beta_k GBI_i,t-k + gamma' Z_it + error_it`
+The primary two-sided tests use the null-imposed wild cluster bootstrap with 9,999 draws from the six-point Webb distribution, clustered by country. The pointwise 95% intervals use bootstrap-t quantiles. The main analysis has 14 clusters. Each country deletion has 13. Group-specific regressions have seven.
 
-for `k = 0, 1, 2`.
+Equation (11) applies the Holm correction. Within a sample and outcome, the relevant families contain three horizon slopes, two timing contrasts or three group interactions. For the six timing contrasts across samples, the smallest adjusted p value is 0.0882. Including both definitions raises it to 0.1764. A 99,999-draw check and a complete enumeration of 16,384 sign patterns assess sensitivity to resampling.
 
-`Z_it` contains:
-
-- annual real GDP growth; and
-- growth in total electricity generation.
-
-Country and year fixed effects are included.
-
-## Sample convention
-
-- `t`: 2014–2024
-- `t-1`: 2014–2024, using 2013 financing for the first lagged observation
-- `t-2`: 2014–2024, using 2012 financing to construct the two-year lag for 2014
-
-All three primary horizon-specific models therefore use the same 154 country-year observations. Pre-sample issuance history is used only to construct lagged exposures and does not alter the estimation sample.
-
-## Inference
-
-Conventional country-clustered standard errors are reported for the main models.
-
-Because there are only 14 country clusters, the replication helper also implements restricted wild-cluster bootstrap-t inference using Webb six-point weights.
-
-The manuscript treats the three horizon-specific primary coefficients as one inferential family and reports a Holm family-wise multiplicity sensitivity.
-
-## Heterogeneity
-
-G7–E7 heterogeneity is evaluated with:
-
-`GBI_i,t-k × E7_i`.
-
-The level effect of `E7_i` is absorbed by country fixed effects.
-
-## Robustness boundaries
-
-Reported sensitivity checks include:
-
-- 2006–2024 extended window;
-- renewable generation excluding bioenergy;
-- `ln(1 + green-bond issuance)` as alternative exposure;
-- log renewable generation;
-- renewable-generation log growth;
-- first-difference specifications; and
-- leave-one-country-out point-estimate checks.
-
-All results are interpreted as associations, not causal effects.
+All 84 non-hydro timing contrasts from deleting one country at a time remain positive. Deleting the United Kingdom's 2022 observation alone reverses the one-year contrasts to −0.381, −0.460 and −0.880 in A, B and C. These exercises change different parts of the panel. Country-specific trends also weaken the timing evidence. Neither test identifies a causal effect.

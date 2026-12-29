@@ -1,0 +1,2847 @@
+{
+  "1": {
+    "key": "1",
+    "title": "Country-year coverage and average exposure, 2014–2024",
+    "widths": [
+      12,
+      8,
+      8,
+      8,
+      14,
+      16,
+      17,
+      17
+    ],
+    "heads": [
+      "Sample",
+      "n",
+      "G7",
+      "E7",
+      "Blank at t",
+      "Any blank",
+      "Share [%]",
+      "Issue [%]"
+    ],
+    "body": [
+      [
+        "A",
+        "154",
+        "77",
+        "77",
+        "20",
+        "44",
+        "14.82",
+        "0.303"
+      ],
+      [
+        "B",
+        "144",
+        "77",
+        "67",
+        "15",
+        "34",
+        "15.43",
+        "0.322"
+      ],
+      [
+        "C",
+        "110",
+        "68",
+        "42",
+        "0",
+        "0",
+        "17.46",
+        "0.410"
+      ]
+    ],
+    "note": "a) A retains all rows, B removes flagged histories, and C requires three positive records. Any blank covers years t to t − 2. Share is mean non-hydro generation as a percentage of total generation. Issue is mean issuance as a percentage of gross domestic product (GDP).\nb) In 2024 the panel accounts for 72.64% of world GDP, 51.61% of recorded world green issuance (13 observed amounts), 73.98% of electricity and 79.45% of non-hydro renewable output in the 197-system electricity extract. Table S3 gives denominators.",
+    "left": 1
+  },
+  "2": {
+    "key": "2",
+    "title": "Separate horizon estimates with and without hydroelectricity",
+    "widths": [
+      7,
+      6,
+      12,
+      26,
+      10,
+      12,
+      13,
+      14
+    ],
+    "heads": [
+      "Set",
+      "Lag",
+      "NH slope",
+      "95% interval, NH",
+      "p, NH",
+      "pₕ, NH",
+      "All slope",
+      "pₕ, all"
+    ],
+    "body": [
+      [
+        "A",
+        "0",
+        "1.122",
+        "−2.253 to 4.495",
+        "0.491",
+        "0.757",
+        "1.376",
+        "0.563"
+      ],
+      [
+        "A",
+        "1",
+        "1.670",
+        "−1.827 to 5.177",
+        "0.378",
+        "0.757",
+        "2.426",
+        "0.563"
+      ],
+      [
+        "A",
+        "2",
+        "2.091",
+        "−0.591 to 4.793",
+        "0.190",
+        "0.569",
+        "2.880",
+        "0.249"
+      ],
+      [
+        "B",
+        "0",
+        "1.022",
+        "−2.545 to 4.561",
+        "0.532",
+        "0.805",
+        "1.297",
+        "0.652"
+      ],
+      [
+        "B",
+        "1",
+        "1.619",
+        "−2.008 to 5.276",
+        "0.403",
+        "0.805",
+        "2.369",
+        "0.652"
+      ],
+      [
+        "B",
+        "2",
+        "1.973",
+        "−0.617 to 4.562",
+        "0.201",
+        "0.603",
+        "2.928",
+        "0.159"
+      ],
+      [
+        "C",
+        "0",
+        "0.649",
+        "−1.182 to 2.474",
+        "0.572",
+        "0.862",
+        "0.836",
+        "0.658"
+      ],
+      [
+        "C",
+        "1",
+        "1.091",
+        "−1.619 to 3.846",
+        "0.431",
+        "0.862",
+        "1.789",
+        "0.658"
+      ],
+      [
+        "C",
+        "2",
+        "1.294",
+        "−0.304 to 2.873",
+        "0.228",
+        "0.683",
+        "2.211",
+        "0.042"
+      ]
+    ],
+    "note": "a) NH excludes hydro from the numerator. All includes hydro. Slopes are percentage points of share per percentage point of issuance/GDP. Lag is in years. A, B, and C use 154, 144, and 110 observations, respectively.\nb) Two-sided restricted wild cluster bootstrap-t, 14 countries, 9,999 Webb draws. Intervals are pointwise. pₕ denotes Holm adjustment over three horizons per sample and definition. Equation (6) includes country and year effects and both growth controls.",
+    "left": 1
+  },
+  "3": {
+    "key": "3",
+    "title": "Lagged minus contemporaneous slopes in the joint model",
+    "widths": [
+      8,
+      9,
+      8,
+      14,
+      26,
+      10,
+      12,
+      13
+    ],
+    "heads": [
+      "Set",
+      "n",
+      "Lag",
+      "Difference",
+      "95% interval",
+      "p",
+      "pₕ (2)",
+      "pₕ (6)"
+    ],
+    "body": [
+      [
+        "A",
+        "154",
+        "1",
+        "0.727",
+        "0.080 to 1.370",
+        "0.018",
+        "0.036",
+        "0.090"
+      ],
+      [
+        "A",
+        "154",
+        "2",
+        "1.235",
+        "0.039 to 2.434",
+        "0.042",
+        "0.042",
+        "0.168"
+      ],
+      [
+        "B",
+        "144",
+        "1",
+        "0.789",
+        "0.108 to 1.476",
+        "0.015",
+        "0.029",
+        "0.088"
+      ],
+      [
+        "B",
+        "144",
+        "2",
+        "1.204",
+        "−0.140 to 2.587",
+        "0.087",
+        "0.087",
+        "0.261"
+      ],
+      [
+        "C",
+        "110",
+        "1",
+        "0.507",
+        "−0.146 to 1.148",
+        "0.148",
+        "0.296",
+        "0.296"
+      ],
+      [
+        "C",
+        "110",
+        "2",
+        "0.716",
+        "−0.921 to 2.323",
+        "0.367",
+        "0.367",
+        "0.367"
+      ]
+    ],
+    "note": "a) Equation (7) includes all three exposures. Lag denotes years before generation. Differences use percentage points of non-hydro share per percentage point of issuance/GDP.\nb) Two-sided restricted wild cluster bootstrap-t, 14 countries, 9,999 Webb draws. Pointwise intervals. Holm probabilities adjust over the two contrasts per sample or all six non-hydro contrasts.",
+    "left": 1
+  },
+  "4": {
+    "key": "4",
+    "title": "Group-specific slopes and direct tests of heterogeneity",
+    "widths": [
+      7,
+      7,
+      11,
+      12,
+      14,
+      27,
+      10,
+      12
+    ],
+    "heads": [
+      "Set",
+      "Lag",
+      "G7",
+      "E7",
+      "E7 − G7",
+      "95% interval",
+      "p",
+      "pₕ"
+    ],
+    "body": [
+      [
+        "A",
+        "0",
+        "1.246",
+        "−2.599",
+        "−3.845",
+        "−12.639 to 5.005",
+        "0.422",
+        "1.000"
+      ],
+      [
+        "A",
+        "1",
+        "1.722",
+        "−1.465",
+        "−3.187",
+        "−13.256 to 6.753",
+        "0.516",
+        "1.000"
+      ],
+      [
+        "A",
+        "2",
+        "2.142",
+        "−1.356",
+        "−3.498",
+        "−13.469 to 6.381",
+        "0.505",
+        "1.000"
+      ],
+      [
+        "B",
+        "0",
+        "1.161",
+        "−3.040",
+        "−4.201",
+        "−13.125 to 4.860",
+        "0.402",
+        "1.000"
+      ],
+      [
+        "B",
+        "1",
+        "1.679",
+        "−1.929",
+        "−3.608",
+        "−13.219 to 6.015",
+        "0.469",
+        "1.000"
+      ],
+      [
+        "B",
+        "2",
+        "2.024",
+        "−1.943",
+        "−3.966",
+        "−14.149 to 6.278",
+        "0.477",
+        "1.000"
+      ],
+      [
+        "C",
+        "0",
+        "0.739",
+        "−1.230",
+        "−1.969",
+        "−4.370 to 0.453",
+        "0.108",
+        "0.324"
+      ],
+      [
+        "C",
+        "1",
+        "1.141",
+        "−0.242",
+        "−1.383",
+        "−4.245 to 1.488",
+        "0.328",
+        "0.656"
+      ],
+      [
+        "C",
+        "2",
+        "1.326",
+        "0.336",
+        "−0.991",
+        "−5.223 to 3.254",
+        "0.636",
+        "0.656"
+      ]
+    ],
+    "note": "a) Slopes from Equation (8) use non-hydro percentage points per percentage point of issuance/GDP. Lag in years. A, B, and C contain 154, 144, and 110 observations. Intervals and tests concern the interaction.\nb) Two-sided restricted wild cluster bootstrap-t, 14 countries, 9,999 Webb draws. Pointwise intervals. Holm adjustment covers the three interactions within each sample.",
+    "left": 1
+  },
+  "5": {
+    "key": "5",
+    "title": "Sensitivity of slopes and timing contrasts to specification",
+    "widths": [
+      34,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+    ],
+    "heads": [
+      "Specification",
+      "A",
+      "pₕ",
+      "B",
+      "pₕ",
+      "C",
+      "pₕ"
+    ],
+    "body": [
+      [
+        "Output [TWh], lag 2",
+        "−45.977",
+        "0.4665",
+        "−51.814",
+        "0.4629",
+        "−77.829",
+        "0.3087"
+      ],
+      [
+        "Log output, lag 2",
+        "−0.242",
+        "0.0174",
+        "−0.233",
+        "0.0162",
+        "−0.130",
+        "0.0483"
+      ],
+      [
+        "Log output with trends, lag 2",
+        "−0.001",
+        "0.9490",
+        "−0.002",
+        "0.9291",
+        "−0.008",
+        "0.7735"
+      ],
+      [
+        "Output growth, lag 2",
+        "3.082",
+        "0.4408",
+        "2.115",
+        "0.7209",
+        "2.667",
+        "0.4858"
+      ],
+      [
+        "Share change, lag 0",
+        "−0.663",
+        "0.0198",
+        "−0.682",
+        "0.0195",
+        "−0.732",
+        "0.0180"
+      ],
+      [
+        "Three fuels, 1 vs. 0",
+        "0.713",
+        "0.0654",
+        "0.773",
+        "0.0448",
+        "0.501",
+        "0.3074"
+      ],
+      [
+        "No generation control, 1 vs. 0",
+        "0.594",
+        "0.0502",
+        "0.636",
+        "0.1024",
+        "0.345",
+        "0.5519"
+      ],
+      [
+        "Country trends, 1 vs. 0",
+        "0.083",
+        "1.0000",
+        "0.097",
+        "1.0000",
+        "−0.005",
+        "1.0000"
+      ]
+    ],
+    "note": "a) A, B, and C contain 154, 144, and 110 observations. Output excludes hydro. Growth is 100 times the log change. Share change uses annual differences. Three fuels include wind, solar, and bioenergy. The last three rows compare one-year and current slopes in share points.\nb) Two-sided restricted wild cluster bootstrap-t, 14 countries, 9,999 Webb draws. Holm adjustment is within sample and specification over three slopes or two contrasts. Tables S8–S12 give further results.",
+    "left": 1
+  },
+  "S1": {
+    "key": "S1",
+    "title": "Source series, transformations, and observation units",
+    "widths": [
+      21,
+      32,
+      47
+    ],
+    "heads": [
+      "Source",
+      "Series and scale",
+      "Construction and scope"
+    ],
+    "body": [
+      [
+        "IMF",
+        "Green Bond Issuances by Country [US$ billion]",
+        "Annual nominal flow. Store source blanks before creating the zero-coded version. World coverage uses the separate global flow."
+      ],
+      [
+        "IMF",
+        "Cumulative Green Bond Issuances by Type of Currency",
+        "World breakdown only. The cumulative totals cannot reveal annual country coverage."
+      ],
+      [
+        "World Bank",
+        "NY.GDP.MKTP.CD [US$]",
+        "GDP at current prices. Multiply the issuance series by one billion before dividing."
+      ],
+      [
+        "World Bank",
+        "NY.GDP.MKTP.KD.ZG [%]",
+        "Annual real GDP growth, entered as reported."
+      ],
+      [
+        "Ember",
+        "Generation by fuel [TWh]",
+        "Total includes all reported generation types. Hydro is subtracted only from the renewable numerator."
+      ],
+      [
+        "Energy Institute",
+        "Statistical Review 2025 [TWh]",
+        "Total generation for 2014–2024 and a 2024 comparison of non-hydro shares."
+      ],
+      [
+        "LSEG",
+        "Green security records",
+        "Security identifier for deduplication. Issuer identifier for country linkage. Issue year for matching."
+      ],
+      [
+        "Bundesbank",
+        "Federal securities [€ billion]",
+        "Last available trading day of each month, 2020–2024. December levels define changes."
+      ],
+      [
+        "German government",
+        "Allocation and impact reports",
+        "Dates eligible expenditure separately from security issuance."
+      ]
+    ],
+    "note": "a) IMF denotes International Monetary Fund. GDP denotes gross domestic product. LSEG denotes London Stock Exchange Group. TWh denotes terawatt-hours.\nb) The archived panel begins in 2006. The 2014–2024 primary window uses 2012–2013 issuance for lags. The source manifest records snapshot identifiers and file checksums.",
+    "left": 3
+  },
+  "S2": {
+    "key": "S2",
+    "title": "Country-level audit of issuance blanks and retained outcome years",
+    "widths": [
+      10,
+      10,
+      39,
+      14,
+      9,
+      9,
+      9
+    ],
+    "heads": [
+      "Code",
+      "Group",
+      "Blank issuance years",
+      "Flagged",
+      "A",
+      "B",
+      "C"
+    ],
+    "body": [
+      [
+        "BRA",
+        "E7",
+        "2014",
+        "—",
+        "11",
+        "11",
+        "8"
+      ],
+      [
+        "CAN",
+        "G7",
+        "—",
+        "—",
+        "11",
+        "11",
+        "9"
+      ],
+      [
+        "CHN",
+        "E7",
+        "—",
+        "—",
+        "11",
+        "11",
+        "9"
+      ],
+      [
+        "DEU",
+        "G7",
+        "—",
+        "—",
+        "11",
+        "11",
+        "10"
+      ],
+      [
+        "FRA",
+        "G7",
+        "—",
+        "—",
+        "11",
+        "11",
+        "11"
+      ],
+      [
+        "GBR",
+        "G7",
+        "—",
+        "—",
+        "11",
+        "11",
+        "11"
+      ],
+      [
+        "IDN",
+        "E7",
+        "2014, 2015, 2016, 2017",
+        "—",
+        "11",
+        "11",
+        "5"
+      ],
+      [
+        "IND",
+        "E7",
+        "2014, 2018",
+        "2018",
+        "11",
+        "8",
+        "5"
+      ],
+      [
+        "ITA",
+        "G7",
+        "2015",
+        "—",
+        "11",
+        "11",
+        "7"
+      ],
+      [
+        "JPN",
+        "G7",
+        "—",
+        "—",
+        "11",
+        "11",
+        "9"
+      ],
+      [
+        "MEX",
+        "E7",
+        "2014",
+        "—",
+        "11",
+        "11",
+        "8"
+      ],
+      [
+        "RUS",
+        "E7",
+        "2014, 2015, 2016, 2017, 2018, 2024",
+        "2018, 2024",
+        "11",
+        "7",
+        "3"
+      ],
+      [
+        "TUR",
+        "E7",
+        "2014, 2015, 2016, 2017, 2018",
+        "2017",
+        "11",
+        "8",
+        "4"
+      ],
+      [
+        "USA",
+        "G7",
+        "—",
+        "—",
+        "11",
+        "11",
+        "11"
+      ]
+    ],
+    "note": "a) Three-letter country codes identify the economies listed in Section 3.1. Dashes indicate no such records in 2014–2024. Counts refer to outcome years. A has 154 observations, B has 144, and C has 110.\nb) Exposure histories start in 2012. A flag in year t affects rows t, t + 1, and t + 2 within the study window. Pre-2014 records appear in Figure S2.",
+    "left": 4
+  },
+  "S3": {
+    "key": "S3",
+    "title": "Coverage of reference totals in 2024",
+    "widths": [
+      30,
+      15,
+      17,
+      12,
+      12,
+      14
+    ],
+    "heads": [
+      "Measure",
+      "Panel",
+      "Reference",
+      "G7 [%]",
+      "E7 [%]",
+      "Total [%]"
+    ],
+    "body": [
+      [
+        "GDP [US$ trillion]",
+        "80.873",
+        "111.326",
+        "44.28",
+        "28.37",
+        "72.64"
+      ],
+      [
+        "Green issues [US$ billion]",
+        "298.006",
+        "577.405",
+        "37.16",
+        "14.45",
+        "51.61"
+      ],
+      [
+        "Electricity [TWh]",
+        "22800.07",
+        "30819.73",
+        "24.83",
+        "49.15",
+        "73.98"
+      ],
+      [
+        "Renewables [TWh]",
+        "7390.91",
+        "9853.92",
+        "24.57",
+        "50.44",
+        "75.00"
+      ],
+      [
+        "Non-hydro [TWh]",
+        "4317.45",
+        "5434.34",
+        "29.57",
+        "49.87",
+        "79.45"
+      ],
+      [
+        "Wind and solar [TWh]",
+        "3719.93",
+        "4644.97",
+        "29.33",
+        "50.75",
+        "80.09"
+      ]
+    ],
+    "note": "a) Both group percentages use the same reference total. Totals use unrounded inputs. World Bank and IMF world series supply the first two denominators. Russia has no reported 2024 green issuance amount. Electricity denominators cover 197 systems in the Ember extract.\nb) GDP denotes gross domestic product. TWh denotes terawatt-hours. Renewables include hydro. Non-hydro subtracts hydroelectric output.",
+    "left": 1
+  },
+  "S4": {
+    "key": "S4",
+    "title": "Country-year overlap of IMF issuance and LSEG securities",
+    "widths": [
+      13,
+      14,
+      11,
+      21,
+      20,
+      21
+    ],
+    "heads": [
+      "Sample",
+      "Group",
+      "n",
+      "IMF positive",
+      "LSEG match",
+      "Overlap [%]"
+    ],
+    "body": [
+      [
+        "A",
+        "G7",
+        "77",
+        "76",
+        "66",
+        "86.84"
+      ],
+      [
+        "A",
+        "E7",
+        "77",
+        "58",
+        "36",
+        "62.07"
+      ],
+      [
+        "A",
+        "All",
+        "154",
+        "134",
+        "102",
+        "76.12"
+      ],
+      [
+        "B",
+        "G7",
+        "77",
+        "76",
+        "66",
+        "86.84"
+      ],
+      [
+        "B",
+        "E7",
+        "67",
+        "53",
+        "33",
+        "62.26"
+      ],
+      [
+        "B",
+        "All",
+        "144",
+        "129",
+        "99",
+        "76.74"
+      ],
+      [
+        "C",
+        "G7",
+        "68",
+        "68",
+        "63",
+        "92.65"
+      ],
+      [
+        "C",
+        "E7",
+        "42",
+        "42",
+        "29",
+        "69.05"
+      ],
+      [
+        "C",
+        "All",
+        "110",
+        "110",
+        "92",
+        "83.64"
+      ]
+    ],
+    "note": "a) Overlap divides matched positive country-years by all positive IMF country-years. It does not measure the percentage of dollars or the number of securities captured.\nb) A is the full panel. B excludes flagged histories. C requires a positive record in each of three consecutive years.",
+    "left": 2
+  },
+  "S5": {
+    "key": "S5",
+    "title": "German green federal securities at year-end",
+    "widths": [
+      11,
+      12,
+      17,
+      17,
+      22,
+      21
+    ],
+    "heads": [
+      "Year",
+      "ISINs",
+      "Stock",
+      "Increase",
+      "Existing ISINs",
+      "New ISINs"
+    ],
+    "body": [
+      [
+        "2020",
+        "2",
+        "11.50",
+        "11.50",
+        "0.00",
+        "11.50"
+      ],
+      [
+        "2021",
+        "4",
+        "24.00",
+        "12.50",
+        "0.00",
+        "12.50"
+      ],
+      [
+        "2022",
+        "5",
+        "38.50",
+        "14.50",
+        "9.50",
+        "5.00"
+      ],
+      [
+        "2023",
+        "7",
+        "55.75",
+        "17.25",
+        "5.50",
+        "11.75"
+      ],
+      [
+        "2024",
+        "8",
+        "73.25",
+        "17.50",
+        "13.00",
+        "4.50"
+      ]
+    ],
+    "note": "a) All amounts are nominal figures in billions of euros. ISIN denotes International Securities Identification Number. The first year starts from a zero green stock. An existing identifier has a positive amount in the preceding December.\nb) Stock changes are specific to this window, in which the tracked lines do not decline. They are not a general measure of gross borrowing when redemptions occur.",
+    "left": 1
+  },
+  "S6a": {
+    "key": "S6a",
+    "title": "Horizon slopes and timing contrasts by outcome",
+    "widths": [
+      16,
+      6,
+      6,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ],
+    "heads": [
+      "Model",
+      "Set",
+      "Lag",
+      "NH",
+      "SE",
+      "p",
+      "pₕ",
+      "Incl.",
+      "SE",
+      "p",
+      "pₕ"
+    ],
+    "body": [
+      [
+        "Separate",
+        "A",
+        "0",
+        "1.122",
+        "1.372",
+        "0.491",
+        "0.757",
+        "1.376",
+        "1.413",
+        "0.447",
+        "0.563"
+      ],
+      [
+        "Separate",
+        "A",
+        "1",
+        "1.670",
+        "1.438",
+        "0.378",
+        "0.757",
+        "2.426",
+        "1.507",
+        "0.282",
+        "0.563"
+      ],
+      [
+        "Separate",
+        "A",
+        "2",
+        "2.091",
+        "1.435",
+        "0.190",
+        "0.569",
+        "2.880",
+        "1.619",
+        "0.083",
+        "0.249"
+      ],
+      [
+        "Separate",
+        "B",
+        "0",
+        "1.022",
+        "1.361",
+        "0.532",
+        "0.805",
+        "1.297",
+        "1.432",
+        "0.480",
+        "0.652"
+      ],
+      [
+        "Separate",
+        "B",
+        "1",
+        "1.619",
+        "1.425",
+        "0.403",
+        "0.805",
+        "2.369",
+        "1.521",
+        "0.326",
+        "0.652"
+      ],
+      [
+        "Separate",
+        "B",
+        "2",
+        "1.973",
+        "1.367",
+        "0.201",
+        "0.603",
+        "2.928",
+        "1.516",
+        "0.053",
+        "0.159"
+      ],
+      [
+        "Separate",
+        "C",
+        "0",
+        "0.649",
+        "0.866",
+        "0.572",
+        "0.862",
+        "0.836",
+        "1.148",
+        "0.558",
+        "0.658"
+      ],
+      [
+        "Separate",
+        "C",
+        "1",
+        "1.091",
+        "1.044",
+        "0.431",
+        "0.862",
+        "1.789",
+        "1.300",
+        "0.329",
+        "0.658"
+      ],
+      [
+        "Separate",
+        "C",
+        "2",
+        "1.294",
+        "1.197",
+        "0.228",
+        "0.683",
+        "2.211",
+        "1.445",
+        "0.014",
+        "0.042"
+      ],
+      [
+        "Joint",
+        "A",
+        "0",
+        "0.439",
+        "0.978",
+        "0.703",
+        "0.742",
+        "0.392",
+        "1.124",
+        "0.806",
+        "0.806"
+      ],
+      [
+        "Joint",
+        "A",
+        "1",
+        "1.166",
+        "0.932",
+        "0.371",
+        "0.742",
+        "1.779",
+        "0.904",
+        "0.224",
+        "0.448"
+      ],
+      [
+        "Joint",
+        "A",
+        "2",
+        "1.674",
+        "0.897",
+        "0.159",
+        "0.476",
+        "2.314",
+        "1.048",
+        "0.088",
+        "0.263"
+      ],
+      [
+        "Joint",
+        "B",
+        "0",
+        "0.369",
+        "1.005",
+        "0.753",
+        "0.778",
+        "0.313",
+        "1.183",
+        "0.851",
+        "0.851"
+      ],
+      [
+        "Joint",
+        "B",
+        "1",
+        "1.158",
+        "0.963",
+        "0.389",
+        "0.778",
+        "1.724",
+        "0.954",
+        "0.261",
+        "0.522"
+      ],
+      [
+        "Joint",
+        "B",
+        "2",
+        "1.573",
+        "0.834",
+        "0.147",
+        "0.441",
+        "2.393",
+        "0.935",
+        "0.054",
+        "0.161"
+      ],
+      [
+        "Joint",
+        "C",
+        "0",
+        "0.360",
+        "0.627",
+        "0.638",
+        "0.839",
+        "0.340",
+        "0.996",
+        "0.809",
+        "0.809"
+      ],
+      [
+        "Joint",
+        "C",
+        "1",
+        "0.867",
+        "0.747",
+        "0.419",
+        "0.839",
+        "1.427",
+        "0.840",
+        "0.258",
+        "0.516"
+      ],
+      [
+        "Joint",
+        "C",
+        "2",
+        "1.076",
+        "0.883",
+        "0.166",
+        "0.497",
+        "1.894",
+        "1.016",
+        "0.019",
+        "0.057"
+      ],
+      [
+        "Contrast",
+        "A",
+        "1",
+        "0.727",
+        "0.424",
+        "0.018",
+        "0.036",
+        "1.388",
+        "0.919",
+        "0.099",
+        "0.099"
+      ],
+      [
+        "Contrast",
+        "A",
+        "2",
+        "1.235",
+        "0.902",
+        "0.042",
+        "0.042",
+        "1.923",
+        "1.350",
+        "0.032",
+        "0.063"
+      ],
+      [
+        "Contrast",
+        "B",
+        "1",
+        "0.789",
+        "0.434",
+        "0.015",
+        "0.029",
+        "1.412",
+        "0.920",
+        "0.088",
+        "0.088"
+      ],
+      [
+        "Contrast",
+        "B",
+        "2",
+        "1.204",
+        "0.937",
+        "0.087",
+        "0.087",
+        "2.081",
+        "1.400",
+        "0.020",
+        "0.041"
+      ],
+      [
+        "Contrast",
+        "C",
+        "1",
+        "0.507",
+        "0.413",
+        "0.148",
+        "0.296",
+        "1.087",
+        "0.912",
+        "0.174",
+        "0.335"
+      ],
+      [
+        "Contrast",
+        "C",
+        "2",
+        "0.716",
+        "0.942",
+        "0.367",
+        "0.367",
+        "1.554",
+        "1.446",
+        "0.168",
+        "0.335"
+      ]
+    ],
+    "note": "a) NH and Incl. are slopes for non-hydro and inclusive shares in percentage points per percentage point of issuance/GDP. SE denotes country-clustered standard error. Joint includes all three horizons. Contrast compares a lag with the same-year slope within that model.\nb) Two-sided restricted wild cluster bootstrap-t, 14 countries, 9,999 Webb draws. Holm adjustment spans three slopes or two contrasts within each definition and sample. Sample sizes are 154 (A), 144 (B), and 110 (C).",
+    "left": 1
+  },
+  "S6b": {
+    "key": "S6b",
+    "title": "Direct comparisons of non-hydro and hydro-inclusive estimates",
+    "widths": [
+      15,
+      7,
+      7,
+      9,
+      14,
+      26,
+      11,
+      11
+    ],
+    "heads": [
+      "Quantity",
+      "Set",
+      "Lag",
+      "n",
+      "NH − Incl.",
+      "95% interval",
+      "p",
+      "pₕ"
+    ],
+    "body": [
+      [
+        "Slope",
+        "A",
+        "0",
+        "154",
+        "−0.254",
+        "−1.093 to 0.588",
+        "0.533",
+        "0.533"
+      ],
+      [
+        "Slope",
+        "A",
+        "1",
+        "154",
+        "−0.756",
+        "−1.532 to 0.022",
+        "0.056",
+        "0.166"
+      ],
+      [
+        "Slope",
+        "A",
+        "2",
+        "154",
+        "−0.789",
+        "−1.598 to 0.009",
+        "0.055",
+        "0.166"
+      ],
+      [
+        "Slope",
+        "B",
+        "0",
+        "144",
+        "−0.275",
+        "−1.125 to 0.584",
+        "0.536",
+        "0.536"
+      ],
+      [
+        "Slope",
+        "B",
+        "1",
+        "144",
+        "−0.750",
+        "−1.564 to 0.075",
+        "0.073",
+        "0.147"
+      ],
+      [
+        "Slope",
+        "B",
+        "2",
+        "144",
+        "−0.955",
+        "−1.809 to −0.116",
+        "0.025",
+        "0.074"
+      ],
+      [
+        "Slope",
+        "C",
+        "0",
+        "110",
+        "−0.187",
+        "−1.126 to 0.778",
+        "0.711",
+        "0.711"
+      ],
+      [
+        "Slope",
+        "C",
+        "1",
+        "110",
+        "−0.698",
+        "−1.579 to 0.175",
+        "0.132",
+        "0.264"
+      ],
+      [
+        "Slope",
+        "C",
+        "2",
+        "110",
+        "−0.917",
+        "−1.766 to −0.074",
+        "0.028",
+        "0.085"
+      ],
+      [
+        "Contrast",
+        "A",
+        "1",
+        "154",
+        "−0.661",
+        "−1.682 to 0.409",
+        "0.223",
+        "0.445"
+      ],
+      [
+        "Contrast",
+        "A",
+        "2",
+        "154",
+        "−0.688",
+        "−1.852 to 0.451",
+        "0.243",
+        "0.445"
+      ],
+      [
+        "Contrast",
+        "B",
+        "1",
+        "144",
+        "−0.623",
+        "−1.639 to 0.441",
+        "0.250",
+        "0.293"
+      ],
+      [
+        "Contrast",
+        "B",
+        "2",
+        "144",
+        "−0.876",
+        "−2.045 to 0.320",
+        "0.146",
+        "0.293"
+      ],
+      [
+        "Contrast",
+        "C",
+        "1",
+        "110",
+        "−0.580",
+        "−1.799 to 0.648",
+        "0.382",
+        "0.382"
+      ],
+      [
+        "Contrast",
+        "C",
+        "2",
+        "110",
+        "−0.838",
+        "−2.065 to 0.351",
+        "0.183",
+        "0.365"
+      ]
+    ],
+    "note": "a) The outcome in every row is non-hydro minus inclusive share on identical observations. The difference in slopes is estimated directly for each separate horizon. Contrast rows test changes in the lagged minus current difference.\nb) Two-sided restricted wild cluster bootstrap-t, 14 countries, 9,999 Webb draws. Pointwise intervals. Holm adjustment covers three slopes or two contrasts.",
+    "left": 1
+  },
+  "S7": {
+    "key": "S7",
+    "title": "Separate within-group models",
+    "widths": [
+      7,
+      9,
+      7,
+      8,
+      11,
+      25,
+      9,
+      9,
+      10,
+      10
+    ],
+    "heads": [
+      "Set",
+      "Group",
+      "Lag",
+      "n",
+      "NH",
+      "95% interval, NH",
+      "p",
+      "pₕ",
+      "Incl.",
+      "pₕ, all"
+    ],
+    "body": [
+      [
+        "A",
+        "G7",
+        "0",
+        "77",
+        "1.608",
+        "−1.308 to 4.493",
+        "0.292",
+        "0.551",
+        "1.535",
+        "0.378"
+      ],
+      [
+        "A",
+        "G7",
+        "1",
+        "77",
+        "1.936",
+        "−1.075 to 4.951",
+        "0.275",
+        "0.551",
+        "2.723",
+        "0.110"
+      ],
+      [
+        "A",
+        "G7",
+        "2",
+        "77",
+        "1.979",
+        "0.029 to 3.928",
+        "0.042",
+        "0.125",
+        "2.646",
+        "0.045"
+      ],
+      [
+        "A",
+        "E7",
+        "0",
+        "77",
+        "−1.296",
+        "−7.321 to 4.846",
+        "0.724",
+        "1.000",
+        "−3.090",
+        "0.261"
+      ],
+      [
+        "A",
+        "E7",
+        "1",
+        "77",
+        "0.552",
+        "−8.579 to 9.851",
+        "0.901",
+        "1.000",
+        "0.945",
+        "0.717"
+      ],
+      [
+        "A",
+        "E7",
+        "2",
+        "77",
+        "0.015",
+        "−6.124 to 6.249",
+        "0.997",
+        "1.000",
+        "−3.804",
+        "0.699"
+      ],
+      [
+        "B",
+        "G7",
+        "0",
+        "77",
+        "1.608",
+        "−1.308 to 4.493",
+        "0.292",
+        "0.551",
+        "1.535",
+        "0.378"
+      ],
+      [
+        "B",
+        "G7",
+        "1",
+        "77",
+        "1.936",
+        "−1.075 to 4.951",
+        "0.275",
+        "0.551",
+        "2.723",
+        "0.110"
+      ],
+      [
+        "B",
+        "G7",
+        "2",
+        "77",
+        "1.979",
+        "0.029 to 3.928",
+        "0.042",
+        "0.125",
+        "2.646",
+        "0.045"
+      ],
+      [
+        "B",
+        "E7",
+        "0",
+        "67",
+        "−1.662",
+        "−9.105 to 5.849",
+        "0.708",
+        "1.000",
+        "−3.759",
+        "0.410"
+      ],
+      [
+        "B",
+        "E7",
+        "1",
+        "67",
+        "−0.132",
+        "−9.660 to 9.625",
+        "0.975",
+        "1.000",
+        "0.242",
+        "0.903"
+      ],
+      [
+        "B",
+        "E7",
+        "2",
+        "67",
+        "−0.226",
+        "−8.909 to 8.596",
+        "0.956",
+        "1.000",
+        "−2.843",
+        "0.697"
+      ],
+      [
+        "C",
+        "G7",
+        "0",
+        "68",
+        "1.352",
+        "−0.850 to 3.573",
+        "0.268",
+        "0.660",
+        "1.149",
+        "0.488"
+      ],
+      [
+        "C",
+        "G7",
+        "1",
+        "68",
+        "1.619",
+        "−1.445 to 4.745",
+        "0.307",
+        "0.660",
+        "2.343",
+        "0.389"
+      ],
+      [
+        "C",
+        "G7",
+        "2",
+        "68",
+        "1.623",
+        "−0.607 to 3.851",
+        "0.220",
+        "0.660",
+        "2.256",
+        "0.389"
+      ],
+      [
+        "C",
+        "E7",
+        "0",
+        "42",
+        "−2.262",
+        "−4.876 to 0.353",
+        "0.085",
+        "0.255",
+        "−4.609",
+        "0.080"
+      ],
+      [
+        "C",
+        "E7",
+        "1",
+        "42",
+        "0.109",
+        "−1.190 to 1.450",
+        "0.833",
+        "0.833",
+        "0.586",
+        "0.557"
+      ],
+      [
+        "C",
+        "E7",
+        "2",
+        "42",
+        "2.034",
+        "−1.983 to 6.114",
+        "0.159",
+        "0.318",
+        "−1.965",
+        "0.557"
+      ]
+    ],
+    "note": "a) Each model has seven countries, its own year effects and common controls within the group. The interaction test in Table 4 uses all 14 countries. NH excludes hydro and Incl. includes it.\nb) Two-sided wild cluster bootstrap-t, 9,999 Webb draws. Intervals and the first two p columns refer to NH. Holm adjustment is within group, definition and sample across the three horizons. Seven clusters warrant particular caution.",
+    "left": 1
+  },
+  "S8": {
+    "key": "S8",
+    "title": "Fuel aggregation and scaling of issuance",
+    "widths": [
+      28,
+      8,
+      11,
+      10,
+      11,
+      10,
+      11,
+      11
+    ],
+    "heads": [
+      "Specification",
+      "Set",
+      "Year 0",
+      "pₕ",
+      "Year 1",
+      "pₕ",
+      "Year 2",
+      "pₕ"
+    ],
+    "body": [
+      [
+        "Wind and solar",
+        "A",
+        "0.599",
+        "0.761",
+        "1.539",
+        "0.761",
+        "1.966",
+        "0.566"
+      ],
+      [
+        "Wind and solar",
+        "B",
+        "0.488",
+        "0.817",
+        "1.483",
+        "0.814",
+        "1.857",
+        "0.619"
+      ],
+      [
+        "Wind and solar",
+        "C",
+        "0.001",
+        "1.000",
+        "0.915",
+        "0.905",
+        "1.165",
+        "0.578"
+      ],
+      [
+        "No hydro or bio",
+        "A",
+        "0.507",
+        "0.802",
+        "1.458",
+        "0.802",
+        "1.872",
+        "0.630"
+      ],
+      [
+        "No hydro or bio",
+        "B",
+        "0.395",
+        "0.852",
+        "1.403",
+        "0.852",
+        "1.771",
+        "0.680"
+      ],
+      [
+        "No hydro or bio",
+        "C",
+        "0.004",
+        "0.999",
+        "0.923",
+        "0.901",
+        "1.176",
+        "0.557"
+      ],
+      [
+        "Three fuels",
+        "A",
+        "1.214",
+        "0.722",
+        "1.751",
+        "0.722",
+        "2.185",
+        "0.503"
+      ],
+      [
+        "Three fuels",
+        "B",
+        "1.115",
+        "0.774",
+        "1.700",
+        "0.774",
+        "2.059",
+        "0.541"
+      ],
+      [
+        "Three fuels",
+        "C",
+        "0.647",
+        "0.868",
+        "1.083",
+        "0.868",
+        "1.284",
+        "0.697"
+      ],
+      [
+        "Log issuance",
+        "A",
+        "0.336",
+        "1.000",
+        "0.564",
+        "1.000",
+        "0.697",
+        "1.000"
+      ],
+      [
+        "Log issuance",
+        "B",
+        "0.197",
+        "1.000",
+        "0.438",
+        "1.000",
+        "0.584",
+        "1.000"
+      ],
+      [
+        "Log issuance",
+        "C",
+        "0.387",
+        "1.000",
+        "0.190",
+        "1.000",
+        "0.088",
+        "1.000"
+      ]
+    ],
+    "note": "a) Non-hydro generation is the starting point. Three fuels include wind, solar and bioenergy. No hydro or bio retains other reported renewables. Log issuance uses Equation (5) with the non-hydro share. The remaining rows use Equation (4).\nb) Two-sided restricted wild cluster bootstrap-t, 14 countries, 9,999 Webb draws. Holm adjustment covers three slopes per row. A, B, and C have 154, 144, and 110 observations.",
+    "left": 1
+  },
+  "S9": {
+    "key": "S9",
+    "title": "Alternative measures of renewable output",
+    "widths": [
+      28,
+      8,
+      11,
+      10,
+      11,
+      10,
+      11,
+      11
+    ],
+    "heads": [
+      "Specification",
+      "Set",
+      "Year 0",
+      "pₕ",
+      "Year 1",
+      "pₕ",
+      "Year 2",
+      "pₕ"
+    ],
+    "body": [
+      [
+        "TWh, NH",
+        "A",
+        "−22.101",
+        "0.467",
+        "−33.901",
+        "0.467",
+        "−45.977",
+        "0.467"
+      ],
+      [
+        "TWh, NH",
+        "B",
+        "−23.604",
+        "0.463",
+        "−34.896",
+        "0.463",
+        "−51.814",
+        "0.463"
+      ],
+      [
+        "TWh, NH",
+        "C",
+        "−51.883",
+        "0.309",
+        "−55.892",
+        "0.309",
+        "−77.829",
+        "0.309"
+      ],
+      [
+        "TWh, inclusive",
+        "A",
+        "−29.680",
+        "0.338",
+        "−39.296",
+        "0.338",
+        "−48.648",
+        "0.338"
+      ],
+      [
+        "TWh, inclusive",
+        "B",
+        "−31.025",
+        "0.338",
+        "−40.222",
+        "0.327",
+        "−54.003",
+        "0.338"
+      ],
+      [
+        "TWh, inclusive",
+        "C",
+        "−59.035",
+        "0.259",
+        "−59.230",
+        "0.213",
+        "−78.221",
+        "0.259"
+      ],
+      [
+        "Log, NH",
+        "A",
+        "−0.266",
+        "0.017",
+        "−0.263",
+        "0.017",
+        "−0.242",
+        "0.017"
+      ],
+      [
+        "Log, NH",
+        "B",
+        "−0.252",
+        "0.016",
+        "−0.253",
+        "0.016",
+        "−0.233",
+        "0.016"
+      ],
+      [
+        "Log, NH",
+        "C",
+        "−0.119",
+        "0.048",
+        "−0.135",
+        "0.048",
+        "−0.130",
+        "0.048"
+      ],
+      [
+        "Log, inclusive",
+        "A",
+        "−0.065",
+        "0.320",
+        "−0.050",
+        "0.320",
+        "−0.054",
+        "0.269"
+      ],
+      [
+        "Log, inclusive",
+        "B",
+        "−0.067",
+        "0.299",
+        "−0.052",
+        "0.299",
+        "−0.054",
+        "0.239"
+      ],
+      [
+        "Log, inclusive",
+        "C",
+        "−0.061",
+        "0.130",
+        "−0.045",
+        "0.066",
+        "−0.047",
+        "0.117"
+      ],
+      [
+        "Growth, NH",
+        "A",
+        "−3.375",
+        "0.410",
+        "1.202",
+        "0.441",
+        "3.082",
+        "0.441"
+      ],
+      [
+        "Growth, NH",
+        "B",
+        "−3.536",
+        "0.276",
+        "1.010",
+        "0.721",
+        "2.115",
+        "0.721"
+      ],
+      [
+        "Growth, NH",
+        "C",
+        "−3.802",
+        "0.250",
+        "1.725",
+        "0.486",
+        "2.667",
+        "0.486"
+      ],
+      [
+        "Growth, inclusive",
+        "A",
+        "−4.296",
+        "0.077",
+        "2.259",
+        "0.582",
+        "0.443",
+        "0.801"
+      ],
+      [
+        "Growth, inclusive",
+        "B",
+        "−4.403",
+        "0.079",
+        "2.308",
+        "0.607",
+        "0.877",
+        "0.644"
+      ],
+      [
+        "Growth, inclusive",
+        "C",
+        "−4.763",
+        "0.009",
+        "3.012",
+        "0.251",
+        "1.152",
+        "0.451"
+      ],
+      [
+        "Log, NH + trends",
+        "A",
+        "−0.032",
+        "0.594",
+        "−0.035",
+        "0.210",
+        "−0.001",
+        "0.949"
+      ],
+      [
+        "Log, NH + trends",
+        "B",
+        "−0.029",
+        "0.603",
+        "−0.031",
+        "0.274",
+        "−0.002",
+        "0.929"
+      ],
+      [
+        "Log, NH + trends",
+        "C",
+        "−0.024",
+        "0.773",
+        "−0.023",
+        "0.625",
+        "−0.008",
+        "0.773"
+      ]
+    ],
+    "note": "a) TWh denotes terawatt-hours. NH excludes hydro. Inclusive restores it. Growth is the annual log change multiplied by 100. The last three rows include country-specific linear trends. Units are outcome units per percentage point of issuance/GDP.\nb) Two-sided restricted wild cluster bootstrap-t, 14 countries, 9,999 Webb draws. Holm adjustment spans three slopes per row. A, B, and C have 154, 144, and 110 observations.",
+    "left": 1
+  },
+  "S10": {
+    "key": "S10",
+    "title": "Annual changes and extended estimation windows",
+    "widths": [
+      23,
+      8,
+      8,
+      9,
+      16,
+      12,
+      12,
+      12
+    ],
+    "heads": [
+      "Model",
+      "Set",
+      "Lag",
+      "n",
+      "Years",
+      "Slope",
+      "p",
+      "pₕ"
+    ],
+    "body": [
+      [
+        "First difference",
+        "A",
+        "0",
+        "154",
+        "2014–24",
+        "−0.663",
+        "0.007",
+        "0.020"
+      ],
+      [
+        "First difference",
+        "A",
+        "1",
+        "154",
+        "2014–24",
+        "−0.296",
+        "0.298",
+        "0.298"
+      ],
+      [
+        "First difference",
+        "A",
+        "2",
+        "154",
+        "2014–24",
+        "0.193",
+        "0.063",
+        "0.127"
+      ],
+      [
+        "First difference",
+        "B",
+        "0",
+        "144",
+        "2014–24",
+        "−0.682",
+        "0.007",
+        "0.020"
+      ],
+      [
+        "First difference",
+        "B",
+        "1",
+        "144",
+        "2014–24",
+        "−0.291",
+        "0.394",
+        "0.394"
+      ],
+      [
+        "First difference",
+        "B",
+        "2",
+        "141",
+        "2014–24",
+        "0.203",
+        "0.051",
+        "0.101"
+      ],
+      [
+        "First difference",
+        "C",
+        "0",
+        "110",
+        "2014–24",
+        "−0.732",
+        "0.006",
+        "0.018"
+      ],
+      [
+        "First difference",
+        "C",
+        "1",
+        "110",
+        "2014–24",
+        "−0.287",
+        "0.475",
+        "0.475"
+      ],
+      [
+        "First difference",
+        "C",
+        "2",
+        "97",
+        "2014–24",
+        "0.215",
+        "0.046",
+        "0.093"
+      ],
+      [
+        "Fixed FD rows",
+        "A",
+        "0",
+        "154",
+        "2014–24",
+        "−0.663",
+        "0.007",
+        "0.020"
+      ],
+      [
+        "Fixed FD rows",
+        "A",
+        "1",
+        "154",
+        "2014–24",
+        "−0.296",
+        "0.298",
+        "0.298"
+      ],
+      [
+        "Fixed FD rows",
+        "A",
+        "2",
+        "154",
+        "2014–24",
+        "0.193",
+        "0.063",
+        "0.127"
+      ],
+      [
+        "Fixed FD rows",
+        "B",
+        "0",
+        "141",
+        "2014–24",
+        "−0.688",
+        "0.006",
+        "0.019"
+      ],
+      [
+        "Fixed FD rows",
+        "B",
+        "1",
+        "141",
+        "2014–24",
+        "−0.289",
+        "0.403",
+        "0.403"
+      ],
+      [
+        "Fixed FD rows",
+        "B",
+        "2",
+        "141",
+        "2014–24",
+        "0.203",
+        "0.051",
+        "0.101"
+      ],
+      [
+        "Fixed FD rows",
+        "C",
+        "0",
+        "97",
+        "2014–24",
+        "−0.720",
+        "0.006",
+        "0.019"
+      ],
+      [
+        "Fixed FD rows",
+        "C",
+        "1",
+        "97",
+        "2014–24",
+        "−0.289",
+        "0.446",
+        "0.446"
+      ],
+      [
+        "Fixed FD rows",
+        "C",
+        "2",
+        "97",
+        "2014–24",
+        "0.215",
+        "0.046",
+        "0.093"
+      ],
+      [
+        "Extended",
+        "A",
+        "0",
+        "252",
+        "2007–24",
+        "3.199",
+        "0.249",
+        "0.559"
+      ],
+      [
+        "Extended",
+        "A",
+        "1",
+        "252",
+        "2007–24",
+        "3.726",
+        "0.221",
+        "0.559"
+      ],
+      [
+        "Extended",
+        "A",
+        "2",
+        "238",
+        "2008–24",
+        "3.806",
+        "0.186",
+        "0.559"
+      ],
+      [
+        "Extended",
+        "B",
+        "0",
+        "242",
+        "2007–24",
+        "2.923",
+        "0.288",
+        "0.648"
+      ],
+      [
+        "Extended",
+        "B",
+        "1",
+        "242",
+        "2007–24",
+        "3.470",
+        "0.260",
+        "0.648"
+      ],
+      [
+        "Extended",
+        "B",
+        "2",
+        "228",
+        "2008–24",
+        "3.557",
+        "0.216",
+        "0.648"
+      ],
+      [
+        "Extended",
+        "C",
+        "0",
+        "116",
+        "2010–24",
+        "0.997",
+        "0.415",
+        "0.718"
+      ],
+      [
+        "Extended",
+        "C",
+        "1",
+        "116",
+        "2010–24",
+        "1.401",
+        "0.359",
+        "0.718"
+      ],
+      [
+        "Extended",
+        "C",
+        "2",
+        "116",
+        "2010–24",
+        "1.557",
+        "0.130",
+        "0.390"
+      ],
+      [
+        "Fixed extended",
+        "A",
+        "0",
+        "238",
+        "2008–24",
+        "2.928",
+        "0.267",
+        "0.559"
+      ],
+      [
+        "Fixed extended",
+        "A",
+        "1",
+        "238",
+        "2008–24",
+        "3.462",
+        "0.234",
+        "0.559"
+      ],
+      [
+        "Fixed extended",
+        "A",
+        "2",
+        "238",
+        "2008–24",
+        "3.806",
+        "0.186",
+        "0.559"
+      ],
+      [
+        "Fixed extended",
+        "B",
+        "0",
+        "228",
+        "2008–24",
+        "2.661",
+        "0.305",
+        "0.648"
+      ],
+      [
+        "Fixed extended",
+        "B",
+        "1",
+        "228",
+        "2008–24",
+        "3.224",
+        "0.271",
+        "0.648"
+      ],
+      [
+        "Fixed extended",
+        "B",
+        "2",
+        "228",
+        "2008–24",
+        "3.557",
+        "0.216",
+        "0.648"
+      ],
+      [
+        "Fixed extended",
+        "C",
+        "0",
+        "116",
+        "2010–24",
+        "0.997",
+        "0.415",
+        "0.718"
+      ],
+      [
+        "Fixed extended",
+        "C",
+        "1",
+        "116",
+        "2010–24",
+        "1.401",
+        "0.359",
+        "0.718"
+      ],
+      [
+        "Fixed extended",
+        "C",
+        "2",
+        "116",
+        "2010–24",
+        "1.557",
+        "0.130",
+        "0.390"
+      ]
+    ],
+    "note": "a) First differences (FD) include year effects only. Lag two also uses issuance at t − 3. Fixed FD uses that restriction for every horizon. The extended source history starts in 2006. Growth and lag construction determine the earliest estimable year. Fixed extended imposes the common exposure window.\nb) All outcomes exclude hydro. Two-sided restricted wild cluster bootstrap-t, 14 countries, 9,999 Webb draws. Holm adjustment spans three horizons for each model and set. All models include 14 countries.",
+    "left": 1
+  },
+  "S11a": {
+    "key": "S11a",
+    "title": "Influence on the two timing contrasts",
+    "widths": [
+      8,
+      8,
+      11,
+      12,
+      11,
+      12,
+      13,
+      13,
+      12
+    ],
+    "heads": [
+      "Set",
+      "Lag",
+      "Min.",
+      "Omit",
+      "Max.",
+      "Omit",
+      "pₕ < .05",
+      "Largest",
+      "Wt. [%]"
+    ],
+    "body": [
+      [
+        "A",
+        "1",
+        "0.453",
+        "DEU",
+        "1.238",
+        "GBR",
+        "6/14",
+        "GBR",
+        "51.8"
+      ],
+      [
+        "A",
+        "2",
+        "0.991",
+        "ITA",
+        "2.542",
+        "GBR",
+        "5/14",
+        "GBR",
+        "49.1"
+      ],
+      [
+        "B",
+        "1",
+        "0.525",
+        "DEU",
+        "1.331",
+        "GBR",
+        "8/14",
+        "GBR",
+        "52.3"
+      ],
+      [
+        "B",
+        "2",
+        "0.883",
+        "BRA",
+        "2.571",
+        "GBR",
+        "1/14",
+        "GBR",
+        "48.9"
+      ],
+      [
+        "C",
+        "1",
+        "0.255",
+        "DEU",
+        "0.765",
+        "GBR",
+        "0/14",
+        "GBR",
+        "53.5"
+      ],
+      [
+        "C",
+        "2",
+        "0.449",
+        "JPN",
+        "2.201",
+        "GBR",
+        "1/14",
+        "GBR",
+        "49.8"
+      ]
+    ],
+    "note": "a) Min. and Max. are extremes after omitting one country at a time. Omit identifies the country removed. Counts use 13 clusters, with two-sided bootstrap tests, 9,999 draws and two contrasts per Holm family.\nb) Largest identifies the country with the greatest share of squared least-squares weights for the contrast in the undeleted sample. Wt. reports that percentage. The full deletion series is in deletions.csv.",
+    "left": 1
+  },
+  "S11b": {
+    "key": "S11b",
+    "title": "Sensitivity of timing contrasts to controls and fuel coverage",
+    "widths": [
+      32,
+      9,
+      9,
+      10,
+      14,
+      13,
+      13
+    ],
+    "heads": [
+      "Model",
+      "Set",
+      "Lag",
+      "n",
+      "Contrast",
+      "p",
+      "pₕ"
+    ],
+    "body": [
+      [
+        "Country trends",
+        "A",
+        "1",
+        "154",
+        "0.083",
+        "0.8587",
+        "1.0000"
+      ],
+      [
+        "Country trends",
+        "A",
+        "2",
+        "154",
+        "0.614",
+        "0.5577",
+        "1.0000"
+      ],
+      [
+        "Country trends",
+        "B",
+        "1",
+        "144",
+        "0.097",
+        "0.8416",
+        "1.0000"
+      ],
+      [
+        "Country trends",
+        "B",
+        "2",
+        "144",
+        "0.557",
+        "0.6080",
+        "1.0000"
+      ],
+      [
+        "Country trends",
+        "C",
+        "1",
+        "110",
+        "−0.005",
+        "0.9877",
+        "1.0000"
+      ],
+      [
+        "Country trends",
+        "C",
+        "2",
+        "110",
+        "0.363",
+        "0.7206",
+        "1.0000"
+      ],
+      [
+        "Omit generation growth",
+        "A",
+        "1",
+        "154",
+        "0.594",
+        "0.0371",
+        "0.0502"
+      ],
+      [
+        "Omit generation growth",
+        "A",
+        "2",
+        "154",
+        "1.253",
+        "0.0251",
+        "0.0502"
+      ],
+      [
+        "Omit generation growth",
+        "B",
+        "1",
+        "144",
+        "0.636",
+        "0.0512",
+        "0.1024"
+      ],
+      [
+        "Omit generation growth",
+        "B",
+        "2",
+        "144",
+        "1.240",
+        "0.0512",
+        "0.1024"
+      ],
+      [
+        "Omit generation growth",
+        "C",
+        "1",
+        "110",
+        "0.345",
+        "0.2759",
+        "0.5519"
+      ],
+      [
+        "Omit generation growth",
+        "C",
+        "2",
+        "110",
+        "0.738",
+        "0.2957",
+        "0.5519"
+      ],
+      [
+        "Three fuels",
+        "A",
+        "1",
+        "154",
+        "0.713",
+        "0.0327",
+        "0.0654"
+      ],
+      [
+        "Three fuels",
+        "A",
+        "2",
+        "154",
+        "1.234",
+        "0.0400",
+        "0.0654"
+      ],
+      [
+        "Three fuels",
+        "B",
+        "1",
+        "144",
+        "0.773",
+        "0.0224",
+        "0.0448"
+      ],
+      [
+        "Three fuels",
+        "B",
+        "2",
+        "144",
+        "1.191",
+        "0.0916",
+        "0.0916"
+      ],
+      [
+        "Three fuels",
+        "C",
+        "1",
+        "110",
+        "0.501",
+        "0.1537",
+        "0.3074"
+      ],
+      [
+        "Three fuels",
+        "C",
+        "2",
+        "110",
+        "0.707",
+        "0.3605",
+        "0.3605"
+      ]
+    ],
+    "note": "a) Omit generation growth retains real GDP growth and both sets of fixed effects. Three fuels are wind, solar and bioenergy. All comparisons concern the lagged minus current slope.\nb) Two-sided restricted wild cluster bootstrap-t, 14 countries, 9,999 Webb draws. Holm adjustment covers two contrasts per sample and specification.",
+    "left": 1
+  },
+  "S12": {
+    "key": "S12",
+    "title": "Bootstrap weights and alternative multiplicity families",
+    "widths": [
+      8,
+      8,
+      13,
+      14,
+      14,
+      14,
+      14,
+      15
+    ],
+    "heads": [
+      "Set",
+      "Lag",
+      "Raw p",
+      "Webb",
+      "Long",
+      "Signs",
+      "Six",
+      "Twelve"
+    ],
+    "body": [
+      [
+        "A",
+        "1",
+        "0.0180",
+        "0.0360",
+        "0.0325",
+        "0.0303",
+        "0.0900",
+        "0.1980"
+      ],
+      [
+        "A",
+        "2",
+        "0.0419",
+        "0.0419",
+        "0.0435",
+        "0.0410",
+        "0.1676",
+        "0.3352"
+      ],
+      [
+        "B",
+        "1",
+        "0.0147",
+        "0.0294",
+        "0.0310",
+        "0.0298",
+        "0.0882",
+        "0.1764"
+      ],
+      [
+        "B",
+        "2",
+        "0.0869",
+        "0.0869",
+        "0.0858",
+        "0.0864",
+        "0.2607",
+        "0.6084"
+      ],
+      [
+        "C",
+        "1",
+        "0.1479",
+        "0.2958",
+        "0.3017",
+        "0.3010",
+        "0.2958",
+        "0.6084"
+      ],
+      [
+        "C",
+        "2",
+        "0.3668",
+        "0.3668",
+        "0.3591",
+        "0.3556",
+        "0.3668",
+        "0.6084"
+      ]
+    ],
+    "note": "a) Raw p uses 9,999 Webb draws. Webb, Long (99,999 draws), and Signs (all 16,384 Rademacher weight vectors) give two-contrast Holm probabilities. These are two-sided null-imposed country bootstrap tests on the same 14 clusters. Sign enumeration removes simulation error for those weights.\nb) Six pools the non-hydro timing contrasts across samples. Twelve adds the inclusive contrasts. Both use 9,999 Webb draws. A, B, and C have 154, 144, and 110 rows.",
+    "left": 1
+  }
+}

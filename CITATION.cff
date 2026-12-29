@@ -1,9 +1,17 @@
 cff-version: 1.2.0
-message: "If you use this replication package, please cite the associated manuscript and this repository."
-title: "Green Bonds and Renewable Electricity Replication"
+message: "Please cite the associated study and the exact Git revision used."
+title: "Beyond Hydropower: Green Bonds and Renewable Electricity in G7 and E7 Economies"
 type: software
+version: "1.1"
 authors:
   - family-names: "Küçükoğlu"
     given-names: "Sami"
 repository-code: "https://github.com/Sami6639/Green-Bonds-Renewable-Electricity-Replication"
 license: MIT
+keywords:
+  - distributed lag models
+  - electricity mix
+  - energy transition
+  - green bonds
+  - hydropower
+  - renewable electricity

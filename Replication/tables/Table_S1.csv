@@ -1,0 +1,10 @@
+﻿Source,Series and scale,Construction and scope
+IMF,Green Bond Issuances by Country [US$ billion],Annual nominal flow. Store source blanks before creating the zero-coded version. World coverage uses the separate global flow.
+IMF,Cumulative Green Bond Issuances by Type of Currency,World breakdown only. The cumulative totals cannot reveal annual country coverage.
+World Bank,NY.GDP.MKTP.CD [US$],GDP at current prices. Multiply the issuance series by one billion before dividing.
+World Bank,NY.GDP.MKTP.KD.ZG [%],"Annual real GDP growth, entered as reported."
+Ember,Generation by fuel [TWh],Total includes all reported generation types. Hydro is subtracted only from the renewable numerator.
+Energy Institute,Statistical Review 2025 [TWh],Total generation for 2014–2024 and a 2024 comparison of non-hydro shares.
+LSEG,Green security records,Security identifier for deduplication. Issuer identifier for country linkage. Issue year for matching.
+Bundesbank,Federal securities [€ billion],"Last available trading day of each month, 2020–2024. December levels define changes."
+German government,Allocation and impact reports,Dates eligible expenditure separately from security issuance.

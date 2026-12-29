@@ -8,3 +8,9 @@ venv/
 Thumbs.db
 data/raw/
 outputs/recomputed/
+recomputed/
+private-inputs/
+*.xlsx
+*.parquet
+*.docx
+*.zip
